@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Authentication System</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+    <div class="container">
+        {% with messages = get_flashed_messages() %}
+  {% if messages %}
+    {% for message in messages %}
+    <p style="color: brown;">{{message}}</p>
+    {% endfor %}
+  {% endif %}
+{% endwith %}
+
+        <h1>Welcome</h1>
+
+        <p>Authentication System</p>
+
+        <div class="buttons">
+
+            <a href="{{url_for('userregister')}}" class="btn">Register</a>
+
+            <a href="{{url_for('userlogin')}}" class="btn">Login</a>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

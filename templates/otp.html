@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OTP Verification</title>
+
+    <!-- External CSS -->
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>OTP Verification</h1>
+
+        <p>Please enter the OTP sent to your email.</p>
+
+        <form method="POST">
+
+            <div class="input-box">
+                <label for="otp">Enter OTP</label>
+                <input type="text" id="otp" name="otp"
+                       placeholder="Enter 6-digit OTP"
+                       maxlength="6" required>
+            </div>
+
+            <button type="submit" class="btn">Verify</button>
+
+        </form>
+
+        <p class="login-link">
+            Didn't receive the OTP?
+            <a href="register.html">Resend OTP</a>
+        </p>
+
+    </div>
+
+</body>
+</html>
